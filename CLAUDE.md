@@ -42,4 +42,6 @@ Pushing to **`develop`** (the main branch here) triggers `.github/workflows/hugo
 
 - **Content is TOML front matter (`+++`).** Posts live in `content/posts/`. Set `draft = false` to publish; use `tags` and `categories` arrays (these drive the `/tags/` and `/categories/` taxonomy pages). Markdown allows raw HTML (`markup.goldmark.renderer.unsafe = true`), so inline `<div class="...">` with the custom CSS classes is the styling pattern for the standalone pages.
 
+- **Writing posts: follow `WRITING_STYLE.md`.** Every new or rewritten post in `content/posts/`, whether or not it uses the `technical-article-writer` skill, follows `WRITING_STYLE.md` for voice ("I" for the story, "you" for the steps), tone (casual and playful), TL;DR, code, diagrams and sources. Read it before drafting. Its defaults override the skill's generic intake answers (no CTA, audience = future me).
+
 - **Standalone pages** (`content/about.md`, `projects.md`, `contacts.md`, `archives.md`, `search.md`) are not posts; `search.md` uses `layout = "search"`.
